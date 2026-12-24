@@ -1,0 +1,4 @@
+# Your own approved and rejected texts. They stay on your computer.
+references/voice.md
+__pycache__/
+.DS_Store
