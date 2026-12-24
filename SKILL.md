@@ -1,13 +1,14 @@
 ---
 name: full-stop
 description: >-
-  Final pass that makes a text read like its author and not like Claude, in English and Spanish. Use it
-  unasked on any prose a person will read, before you show it or publish it: PR descriptions, commit
-  messages, review replies, issues, READMEs, docs, website and app copy, posts, emails, bios. Use it too
-  when the user says "this reads like AI", "so Claude", "claudish", "de-slop", "humanize this", "suena a
-  IA", "muy Claude", "claudeísmos", "no parece mío", or turns down a sentence for how it sounds. It covers
-  what stop-slop, declauding, humanizer, avoid-ai-writing, humanizalo and unslop-es do: load this one in
-  their place. Not for code, quotations or fiction.
+  Load this before you write any text that the user will send, post or publish, in English or Spanish, even a
+  short one you could write without help: emails and messages, PR descriptions, commit messages, review
+  replies, issues, READMEs, docs, website and app copy, posts, bios. It takes Claude's habits out, so the text
+  reads like its author. Users won't ask for it by name. Load it too when they say "this reads like AI", "so
+  Claude", "claudish", "de-slop", "humanize this", "suena a IA", "muy Claude", "claudeísmos", "no parece mío",
+  or turn down a sentence for how it sounds. It covers what stop-slop, declauding, humanizer,
+  avoid-ai-writing, humanizalo and unslop-es do: load this one in their place. Not for code, quotations or
+  fiction.
 license: MIT
 ---
 

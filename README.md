@@ -20,8 +20,15 @@ The same part after the skill:
 git clone https://github.com/jmbarrancoml/full-stop ~/.claude/skills/full-stop
 ```
 
-Start a new Claude Code session. Claude uses the skill before it shows you a PR description, a README, an email
-or other text for people, and you can call it with `/full-stop`. I've only tried it in Claude Code.
+Then add this line to `~/.claude/CLAUDE.md`:
+
+```text
+Load the full-stop skill before you write any text that I'll send, post or publish.
+```
+
+You need that line because Claude doesn't load a skill for a text it can already write. I asked for two emails, a
+post, a README and a PR description: without the line it skipped the skill all five times, and with it, it loaded
+the skill all five. You can also call it with `/full-stop`. I've only tried it in Claude Code.
 
 ## Add your own texts
 
