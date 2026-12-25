@@ -98,6 +98,7 @@ itself. Show public text to the user and wait for their yes before you publish i
 
 | Test | How | If it fails |
 |---|---|---|
+| Needed | Would the reader miss it? Look at what's next to it: a demo, a picture, a title. | Delete it |
 | Tail | Cover what follows the last "so", "and", "which" or comma. Could a reader who knows the first half guess it? | Delete the tail |
 | Moved home | Would the sentence fit in another project's README? | Put in the fact that ties it here, or delete it |
 | Ranking | Does it tell the reader which part matters, or how to feel about it? | Delete that and leave the part |
